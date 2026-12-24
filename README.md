@@ -65,5 +65,5 @@ sass --watch styles.scss:styles.css
 - **Nombre:** Jaime Terciado
 - **Especialización:** Maquetación DTP y Gestión de Proyectos de Traducción
 - **Ubicación:** Madrid (España)
-- **LinkedIn:** [linkedin.com/in/jaterli/](https://linkedin.com/in/jaterli/)
+- **LinkedIn:** [linkedin.com/in/jaterli](https://linkedin.com/in/jaterli)
 - **Contacto:** jaime.terciado@gmail.com

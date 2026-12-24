@@ -116,6 +116,7 @@ $color-primary:       #0d131f; // Azul noche profundo
 $color-secondary:     #172033; // Azul pizarra sobrio
 $color-accent:        #c89d56; // Dorado champán
 $color-accent-hover:  #b08642;
+$color-link:          #8a6526; // Dorado oscuro: legible en texto sobre fondo claro
 $color-accent-light:  #e2c28e; // Dorado claro (sobre fondos oscuros)
 
 $color-bg-light:      #f9fafb;
@@ -1016,6 +1017,32 @@ a {
         font-size: 0.85rem;
         color: $color-text-muted;
         margin-bottom: 2rem;
+    }
+}
+
+
+/* ---------- Enlaces dentro de textos ---------- */
+.section__text,
+.section__lead,
+.servicio-card__text,
+.servicio-card__lista,
+.ventaja-card__text,
+.legal-page p,
+.legal-page li {
+    a {
+        color: $color-link;
+        font-weight: 500;
+        text-decoration: underline;
+        text-decoration-color: $color-accent;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.2em;
+        overflow-wrap: anywhere; // evita que una URL larga desborde en móvil
+
+        &:hover,
+        &:focus-visible {
+            color: $color-primary;
+            text-decoration-thickness: 2px;
+        }
     }
 }
 

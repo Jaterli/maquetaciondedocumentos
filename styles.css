@@ -262,6 +262,7 @@ a {
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid #e2e8f0;
+  /* Botón hamburguesa */
 }
 .header__inner {
   display: flex;
@@ -315,9 +316,6 @@ a {
 .header__nav a:not(.btn):hover {
   color: #c89d56;
 }
-.header {
-  /* Botón hamburguesa */
-}
 .header__toggle {
   display: none;
   flex-direction: column;
@@ -332,6 +330,7 @@ a {
   cursor: pointer;
   z-index: 1100;
   -webkit-tap-highlight-color: transparent;
+  /* Estado activo → cruz */
 }
 .header__toggle-bar {
   display: block;
@@ -341,9 +340,6 @@ a {
   border-radius: 2px;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   transform-origin: center;
-}
-.header__toggle {
-  /* Estado activo → cruz */
 }
 .header__toggle.is-active .header__toggle-bar:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
@@ -403,12 +399,10 @@ a {
   color: rgba(255, 255, 255, 0.65);
   text-decoration: none;
   transition: color 0.2s ease;
+  /* Separador vertical fino entre enlaces */
 }
 .footer__nav a:hover {
   color: #c89d56;
-}
-.footer__nav a {
-  /* Separador vertical fino entre enlaces */
 }
 .footer__nav a:not(:last-child)::after {
   content: "";
@@ -421,7 +415,7 @@ a {
   background: rgba(255, 255, 255, 0.15);
 }
 .footer__credit {
-  grid-column: 1 / -1;
+  grid-column: 1/-1;
   padding-top: 1.5rem;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   text-align: center;
@@ -886,6 +880,39 @@ a {
   margin-bottom: 2rem;
 }
 
+/* ---------- Enlaces dentro de textos ---------- */
+.section__text a,
+.section__lead a,
+.servicio-card__text a,
+.servicio-card__lista a,
+.ventaja-card__text a,
+.legal-page p a,
+.legal-page li a {
+  color: #8a6526;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: #c89d56;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  overflow-wrap: anywhere;
+}
+.section__text a:hover, .section__text a:focus-visible,
+.section__lead a:hover,
+.section__lead a:focus-visible,
+.servicio-card__text a:hover,
+.servicio-card__text a:focus-visible,
+.servicio-card__lista a:hover,
+.servicio-card__lista a:focus-visible,
+.ventaja-card__text a:hover,
+.ventaja-card__text a:focus-visible,
+.legal-page p a:hover,
+.legal-page p a:focus-visible,
+.legal-page li a:hover,
+.legal-page li a:focus-visible {
+  color: #0d131f;
+  text-decoration-thickness: 2px;
+}
+
 /* ============================================================
    07. RESPONSIVE
    ============================================================ */
@@ -938,18 +965,16 @@ a {
   .container {
     padding: 0 1rem;
   }
+  .header {
+    /* Mostrar hamburguesa */
+    /* Panel de navegación a pantalla completa */
+  }
   .header__inner {
     height: auto;
     padding: 0.65rem 1.25rem;
   }
-  .header {
-    /* Mostrar hamburguesa */
-  }
   .header__toggle {
     display: flex;
-  }
-  .header {
-    /* Panel de navegación a pantalla completa */
   }
   .header__nav {
     position: fixed;
@@ -965,15 +990,14 @@ a {
     visibility: hidden;
     z-index: 999;
     transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease, visibility 0.3s ease;
+    /* Enlaces más grandes y táctiles */
+    /* Botón CTA dentro del menú */
   }
   .header__nav.is-open {
     transform: translateY(0);
     opacity: 1;
     visibility: visible;
     height: min-content;
-  }
-  .header__nav {
-    /* Enlaces más grandes y táctiles */
   }
   .header__nav a:not(.btn) {
     font-size: 1.2rem;
@@ -995,9 +1019,6 @@ a {
   }
   .header__nav a:not(.btn):hover::after, .header__nav a:not(.btn):focus-visible::after {
     width: 40%;
-  }
-  .header__nav {
-    /* Botón CTA dentro del menú */
   }
   .header__nav .btn--header {
     margin-top: 0.5rem;
