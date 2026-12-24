@@ -3,8 +3,26 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jaime Terciado · Maquetador DTP para traducción</title>
-    <meta name="description" content="Preparo tus archivos antes de traducir y doy formato al documento traducido, listo para imprenta o publicación digital." />
+    <title>Maquetación DTP para traducción | Jaime Terciado</title>
+    <meta name="description" content="Maquetación DTP para agencias de traducción: preparo archivos, convierto PDF a Word y maqueto el documento traducido en InDesign o Word, compatible con Trados." />
+    <link rel="canonical" href="https://maquetaciondedocumentos.com/" />
+
+    <!-- Open Graph / redes sociales -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Maquetación de Documentos" />
+    <meta property="og:url" content="https://maquetaciondedocumentos.com/" />
+    <meta property="og:title" content="Maquetación DTP para traducción | Jaime Terciado" />
+    <meta property="og:description" content="Maquetación DTP para agencias de traducción: preparo archivos, convierto PDF a Word y maqueto el documento traducido en InDesign o Word, compatible con Trados." />
+    <meta property="og:image" content="https://maquetaciondedocumentos.com/img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Jaime Terciado maquetando un documento en su puesto de trabajo" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fuentes de la primera pantalla: se descargan en paralelo con el CSS -->
+    <link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/cormorant-garamond-600.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Estilos principales -->
     <link rel="stylesheet" href="styles.css" />
     <!-- Favicon estándar y compatibilidad heredada -->
@@ -28,7 +46,7 @@
             <!-- Logo e Identidad -->
             <a href="#" class="header__logo">
                 <span class="header__logo-icon">
-                    <img src="img/foto-perfil.jpg" alt="Logo de Jaime Terciado">
+                    <img src="img/foto-perfil-100.webp" alt="Jaime Terciado, maquetador DTP" width="100" height="100">
                 </span>
                 <div class="header__logo-text-group">
                     <span class="header__logo-text">Jaime Terciado</span>
@@ -77,7 +95,11 @@
 
             <div class="hero__image">
                 <div class="hero__image-frame">
-                    <img src="img/hero-img.jpg" alt="Entorno de trabajo de maquetación y preparación de archivos para traducción" />
+                    <img src="img/hero-img.webp"
+                         srcset="img/hero-img-600.webp 600w, img/hero-img.webp 1024w"
+                         sizes="(max-width: 900px) 90vw, 520px"
+                         width="1024" height="1024" fetchpriority="high" decoding="async"
+                         alt="Entorno de trabajo de maquetación y preparación de archivos para traducción" />
                 </div>
             </div>
         </div>
@@ -338,7 +360,7 @@
                 <a href="aviso-legal.html">Aviso legal</a>
                 <a href="politica-privacidad.html">Política de privacidad</a>
                 <a href="politica-cookies.html">Política de cookies</a>
-                <a href="index.html">Inicio</a>
+                <a href="/">Inicio</a>
             </nav>
 
             <!-- Crédito y copyright -->
@@ -350,6 +372,50 @@
         </div>
     </footer>
 
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Jaime Terciado · Maquetación DTP para traducción",
+        "url": "https://maquetaciondedocumentos.com/",
+        "image": "https://maquetaciondedocumentos.com/img/og-image.jpg",
+        "logo": "https://maquetaciondedocumentos.com/img/android-chrome-512x512.png",
+        "description": "Maquetación DTP para agencias de traducción: preparo archivos, convierto PDF a Word y maqueto el documento traducido en InDesign o Word, compatible con Trados.",
+        "email": "jaime.terciado@gmail.com",
+        "telephone": "+34659602588",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Madrid",
+            "addressCountry": "ES"
+        },
+        "areaServed": [
+            "ES",
+            {
+                "@type": "Place",
+                "name": "Servicio en remoto"
+            }
+        ],
+        "availableLanguage": [
+            "es"
+        ],
+        "serviceType": [
+            "Maquetación DTP de documentos traducidos",
+            "Preparación de archivos para traducción",
+            "Conversión de PDF e imágenes a Word",
+            "Exportación de InDesign a IDML para SDL Trados Studio"
+        ],
+        "founder": {
+            "@type": "Person",
+            "name": "Jaime Terciado",
+            "jobTitle": "Maquetador DTP",
+            "url": "https://jaterli.com",
+            "sameAs": [
+                "https://www.linkedin.com/in/jaterli/",
+                "https://jaterli.com"
+            ]
+        }
+    }
+    </script>
     <script src="nav.js" defer></script>
 </body>
 </html>
