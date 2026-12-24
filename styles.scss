@@ -933,7 +933,7 @@ a {
 
     &__grid {
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr); // 4 servicios en 2×2
         gap: 2rem;
     }
 }
